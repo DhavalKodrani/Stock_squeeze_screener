@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T20:09:23Z",
-  "duration_seconds": 0.0,
-  "mode": "intraday",
+  "generated_at": "2026-12-01T04:45:17Z",
+  "duration_seconds": 715.6,
+  "mode": "full",
   "criteria": {
     "max_price": 1000000,
     "min_price": 1.0,
@@ -9,9 +9,890 @@
     "near_expansion_ratio": 0.75
   },
   "counts": {
-    "match": 0,
-    "watch": 0,
+    "match": 8,
+    "watch": 3,
     "none": 0
   },
-  "results": []
+  "results": [
+    {
+      "ticker": "AVZO",
+      "status": "match",
+      "current_price": 5.3,
+      "expected_low": 2.7947,
+      "expected_high": 7.8053,
+      "year_high": 6.228,
+      "year_low": -13.6531,
+      "bandwidth_percentile": 0.83,
+      "avg_dollar_volume": 489626.74,
+      "volume_ratio": 2.4739,
+      "expansion_progress": 2.1512,
+      "confirmations_passed": 5,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": false,
+          "value": 96.14,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": true,
+          "value": 2.0394,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": false,
+          "value": -142.3,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": -0.7162,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": -5.8753,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": -13.2906,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": -0.5448,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 29.1,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        228548.0,
+        57000.0,
+        325000.0,
+        451600.0,
+        197800.0,
+        50500.0,
+        40700.0,
+        28800.0,
+        44000.0,
+        44500.0
+      ],
+      "notes": [
+        "Volume spike: 4.01x yesterday, 0.82x prior 3-day avg (need >= 2x either).",
+        "RSI change: +36.2 over last 5 days (59.9 -> 96.1; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 0.8th percentile of last 120 days.",
+        "Indicator confirmations: 5/8 passed. Failed: RSI, MOMENTUM, MFI."
+      ]
+    },
+    {
+      "ticker": "WDFC",
+      "status": "match",
+      "current_price": 230.42,
+      "expected_low": 222.4946,
+      "expected_high": 238.3454,
+      "year_high": 296.1931,
+      "year_low": 172.0642,
+      "bandwidth_percentile": 8.33,
+      "avg_dollar_volume": 23336937.41,
+      "volume_ratio": 1.873,
+      "expansion_progress": 1.6287,
+      "confirmations_passed": 8,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 62.28,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": true,
+          "value": 0.1065,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 3.14,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 226.0453,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 222.1641,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 212.0286,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 224.8449,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": true,
+          "value": 66.03,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        189700.0,
+        92800.0,
+        120800.0,
+        81000.0,
+        69600.0,
+        101700.0,
+        94300.0,
+        114000.0,
+        121400.0,
+        105300.0
+      ],
+      "notes": [
+        "Volume spike: 2.04x yesterday, 1.93x prior 3-day avg (need >= 2x either).",
+        "RSI change: +11.2 over last 5 days (51.1 -> 62.3; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 8.3th percentile of last 120 days.",
+        "Indicator confirmations: 8/8 passed."
+      ]
+    },
+    {
+      "ticker": "MAN",
+      "status": "match",
+      "current_price": 46.55,
+      "expected_low": 44.3332,
+      "expected_high": 48.7668,
+      "year_high": 63.88,
+      "year_low": 24.5775,
+      "bandwidth_percentile": 9.17,
+      "avg_dollar_volume": 29817602.01,
+      "volume_ratio": 1.697,
+      "expansion_progress": 1.4756,
+      "confirmations_passed": 5,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": false,
+          "value": 49.4,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": true,
+          "value": 0.448,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": false,
+          "value": -0.09,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 45.918,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 46.312,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": false,
+          "value": 51.975,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 45.9321,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": true,
+          "value": 70.69,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        1087000.0,
+        397300.0,
+        531900.0,
+        904100.0,
+        711900.0,
+        1283400.0,
+        573400.0,
+        469900.0,
+        532900.0,
+        531800.0
+      ],
+      "notes": [
+        "Volume spike: 2.74x yesterday, 1.78x prior 3-day avg (need >= 2x either).",
+        "RSI change: +11.1 over last 5 days (38.3 -> 49.4; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 9.2th percentile of last 120 days.",
+        "Indicator confirmations: 5/8 passed. Failed: RSI, MOMENTUM, ICHIMOKU."
+      ]
+    },
+    {
+      "ticker": "JACK",
+      "status": "match",
+      "current_price": 15.13,
+      "expected_low": 13.6225,
+      "expected_high": 16.6375,
+      "year_high": 23.86,
+      "year_low": 8.92,
+      "bandwidth_percentile": 0.83,
+      "avg_dollar_volume": 6883620.5,
+      "volume_ratio": 1.579,
+      "expansion_progress": 1.3731,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 59.92,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": true,
+          "value": 0.0482,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 2.58,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 14.9466,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 13.9945,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": false,
+          "value": 16.98,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 14.1361,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 44.5,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        718400.0,
+        199400.0,
+        438000.0,
+        402200.0,
+        480700.0,
+        997900.0,
+        551000.0,
+        538600.0,
+        250300.0,
+        346900.0
+      ],
+      "notes": [
+        "Volume spike: 3.60x yesterday, 2.07x prior 3-day avg (need >= 2x either).",
+        "RSI change: +13.3 over last 5 days (46.7 -> 59.9; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 0.8th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: ICHIMOKU, MFI."
+      ]
+    },
+    {
+      "ticker": "BAH",
+      "status": "match",
+      "current_price": 87.31,
+      "expected_low": 83.1304,
+      "expected_high": 91.4896,
+      "year_high": 105.9318,
+      "year_low": 58.6513,
+      "bandwidth_percentile": 7.5,
+      "avg_dollar_volume": 163093765.79,
+      "volume_ratio": 1.3969,
+      "expansion_progress": 1.2147,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 59.85,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.1637,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 1.26,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 85.8882,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 84.5266,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 73.5397,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 86.1824,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 44.49,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        2609300.0,
+        824500.0,
+        1452700.0,
+        1639300.0,
+        1361400.0,
+        1273800.0,
+        1264700.0,
+        1472100.0,
+        1383500.0,
+        1227000.0
+      ],
+      "notes": [
+        "Volume spike: 3.16x yesterday, 2.00x prior 3-day avg (need >= 2x either).",
+        "RSI change: +14.5 over last 5 days (45.3 -> 59.8; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 7.5th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: MACD, MFI."
+      ]
+    },
+    {
+      "ticker": "AWR",
+      "status": "match",
+      "current_price": 89.08,
+      "expected_low": 86.8485,
+      "expected_high": 91.3115,
+      "year_high": 91.3648,
+      "year_low": 67.7207,
+      "bandwidth_percentile": 10.0,
+      "avg_dollar_volume": 19341940.8,
+      "volume_ratio": 1.3241,
+      "expansion_progress": 1.1514,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 63.38,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.0303,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 0.94,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 89.0564,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 87.4876,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 85.6253,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 88.1118,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 41.37,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        287500.0,
+        86800.0,
+        233700.0,
+        229000.0,
+        242300.0,
+        212200.0,
+        202500.0,
+        178500.0,
+        211900.0,
+        168200.0
+      ],
+      "notes": [
+        "Volume spike: 3.31x yesterday, 1.57x prior 3-day avg (need >= 2x either).",
+        "RSI change: +11.3 over last 5 days (52.1 -> 63.4; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 10.0th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: MACD, MFI."
+      ]
+    },
+    {
+      "ticker": "D",
+      "status": "match",
+      "current_price": 68.14,
+      "expected_low": 66.6164,
+      "expected_high": 69.6636,
+      "year_high": 72.26,
+      "year_low": 54.166,
+      "bandwidth_percentile": 7.5,
+      "avg_dollar_volume": 344423847.91,
+      "volume_ratio": 1.1991,
+      "expansion_progress": 1.0427,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 59.91,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.1173,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 0.71,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 68.0913,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 67.0787,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 64.2462,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 67.8673,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 29.62,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        6061200.0,
+        2639500.0,
+        3821100.0,
+        3706200.0,
+        4685800.0,
+        5261300.0,
+        6899800.0,
+        8105500.0,
+        6216000.0,
+        4222800.0
+      ],
+      "notes": [
+        "Volume spike: 2.30x yesterday, 1.79x prior 3-day avg (need >= 2x either).",
+        "RSI change: +10.5 over last 5 days (49.4 -> 59.9; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 7.5th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: MACD, MFI."
+      ]
+    },
+    {
+      "ticker": "YEXT",
+      "status": "match",
+      "current_price": 7.66,
+      "expected_low": 7.2562,
+      "expected_high": 8.0638,
+      "year_high": 9.03,
+      "year_low": 3.265,
+      "bandwidth_percentile": 8.33,
+      "avg_dollar_volume": 4991294.2,
+      "volume_ratio": 1.1685,
+      "expansion_progress": 1.0161,
+      "confirmations_passed": 5,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 58.93,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.0172,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": false,
+          "value": -0.13,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 7.5594,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 7.4544,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 6.9,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 7.5455,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 35.21,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        761400.0,
+        307200.0,
+        585700.0,
+        373600.0,
+        580700.0,
+        769000.0,
+        875800.0,
+        700700.0,
+        734100.0,
+        477100.0
+      ],
+      "notes": [
+        "Volume spike: 2.48x yesterday, 1.80x prior 3-day avg (need >= 2x either).",
+        "RSI change: +15.6 over last 5 days (43.3 -> 58.9; need >= +10).",
+        "Volume contracted then expanded on latest bar.",
+        "Bollinger band-width at 8.3th percentile of last 120 days.",
+        "Indicator confirmations: 5/8 passed. Failed: MACD, MOMENTUM, MFI."
+      ]
+    },
+    {
+      "ticker": "RCL",
+      "status": "watch",
+      "current_price": 320.93,
+      "expected_low": 303.0714,
+      "expected_high": 338.7886,
+      "year_high": 350.5895,
+      "year_low": 222.22,
+      "bandwidth_percentile": 5.0,
+      "avg_dollar_volume": 599856667.91,
+      "volume_ratio": 0.9984,
+      "expansion_progress": 0.8682,
+      "confirmations_passed": 5,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 55.74,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -1.8496,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": false,
+          "value": -0.72,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 320.1102,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 312.3048,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 272.155,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 320.4339,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 41.79,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        1866100.0,
+        619700.0,
+        1382500.0,
+        2754600.0,
+        1270300.0,
+        2767100.0,
+        1547300.0,
+        1822900.0,
+        1627200.0,
+        1292100.0
+      ],
+      "notes": [
+        "Volume spike: 3.01x yesterday, 1.18x prior 3-day avg (need >= 2x either).",
+        "RSI change: +10.7 over last 5 days (45.0 -> 55.7; need >= +10).",
+        "Volume approaching expansion trigger (87% of the way there).",
+        "Bollinger band-width at 5.0th percentile of last 120 days.",
+        "Indicator confirmations: 5/8 passed. Failed: MACD, MOMENTUM, MFI."
+      ]
+    },
+    {
+      "ticker": "AMPL",
+      "status": "watch",
+      "current_price": 17.5,
+      "expected_low": 16.2663,
+      "expected_high": 18.7337,
+      "year_high": 18.85,
+      "year_low": 5.51,
+      "bandwidth_percentile": 7.5,
+      "avg_dollar_volume": 34839000.0,
+      "volume_ratio": 0.9733,
+      "expansion_progress": 0.8464,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 57.99,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.0403,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 0.92,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 17.0787,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 16.9258,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 15.375,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 17.0228,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": false,
+          "value": 38.22,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        1937700.0,
+        887300.0,
+        982500.0,
+        1610400.0,
+        940500.0,
+        1429600.0,
+        2122600.0,
+        2375200.0,
+        2957100.0,
+        2050300.0
+      ],
+      "notes": [
+        "Volume spike: 2.18x yesterday, 1.67x prior 3-day avg (need >= 2x either).",
+        "RSI change: +11.3 over last 5 days (46.7 -> 58.0; need >= +10).",
+        "Volume approaching expansion trigger (85% of the way there).",
+        "Bollinger band-width at 7.5th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: MACD, MFI."
+      ]
+    },
+    {
+      "ticker": "WH",
+      "status": "watch",
+      "current_price": 81.38,
+      "expected_low": 78.1261,
+      "expected_high": 84.6339,
+      "year_high": 89.3023,
+      "year_low": 66.87,
+      "bandwidth_percentile": 0.83,
+      "avg_dollar_volume": 87028582.86,
+      "volume_ratio": 0.8881,
+      "expansion_progress": 0.7722,
+      "confirmations_passed": 6,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 59.46,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": false,
+          "value": -0.0022,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 2.6,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": false,
+          "value": 81.7079,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 79.1158,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": true,
+          "value": 74.695,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 79.5785,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": true,
+          "value": 55.81,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        949700.0,
+        342400.0,
+        1289500.0,
+        658500.0,
+        1273200.0,
+        607100.0,
+        1561900.0,
+        1107100.0,
+        915900.0,
+        1076900.0
+      ],
+      "notes": [
+        "Volume spike: 2.77x yesterday, 1.24x prior 3-day avg (need >= 2x either).",
+        "RSI change: +10.5 over last 5 days (49.0 -> 59.5; need >= +10).",
+        "Volume approaching expansion trigger (77% of the way there).",
+        "Bollinger band-width at 0.8th percentile of last 120 days.",
+        "Indicator confirmations: 6/8 passed. Failed: MACD, LSMA."
+      ]
+    }
+  ]
 }
