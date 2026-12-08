@@ -1,4 +1,9 @@
 {
-  "timestamp": "2026-12-04T22:04:31.875227",
-  "tickers": {}
+  "timestamp": "2026-12-08T03:36:25.296865",
+  "tickers": {
+    "CEPF": {
+      "year_high": 10.64,
+      "year_low": 10.13
+    }
+  }
 }

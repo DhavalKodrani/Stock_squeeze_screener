@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T20:42:26Z",
-  "duration_seconds": 0.0,
-  "mode": "intraday",
+  "generated_at": "2026-12-08T03:36:25Z",
+  "duration_seconds": 668.3,
+  "mode": "full",
   "criteria": {
     "max_price": 1000000,
     "min_price": 1.0,
@@ -10,8 +10,89 @@
   },
   "counts": {
     "match": 0,
-    "watch": 0,
+    "watch": 1,
     "none": 0
   },
-  "results": []
+  "results": [
+    {
+      "ticker": "CEPF",
+      "status": "watch",
+      "current_price": 10.37,
+      "expected_low": 10.3443,
+      "expected_high": 10.3957,
+      "year_high": 10.64,
+      "year_low": 10.13,
+      "bandwidth_percentile": 6.67,
+      "avg_dollar_volume": 2856312.77,
+      "volume_ratio": 0.8713,
+      "expansion_progress": 0.7577,
+      "confirmations_passed": 7,
+      "confirmations_total": 8,
+      "indicators": {
+        "rsi": {
+          "pass": true,
+          "value": 67.84,
+          "desc": "RSI in bullish-but-not-overbought band"
+        },
+        "macd": {
+          "pass": true,
+          "value": 0.0023,
+          "desc": "MACD line above signal line"
+        },
+        "momentum": {
+          "pass": true,
+          "value": 0.39,
+          "desc": "N-day rate of change positive (%)"
+        },
+        "lsma": {
+          "pass": true,
+          "value": 10.3444,
+          "desc": "Price above rising least-squares MA"
+        },
+        "ema": {
+          "pass": true,
+          "value": 10.3357,
+          "desc": "Price above EMA"
+        },
+        "ichimoku": {
+          "pass": false,
+          "value": 10.37,
+          "desc": "Price above the Ichimoku cloud"
+        },
+        "vwap": {
+          "pass": true,
+          "value": 10.3359,
+          "desc": "Price above rolling VWAP"
+        },
+        "mfi": {
+          "pass": true,
+          "value": 80.62,
+          "desc": "Money Flow Index in bullish band"
+        }
+      },
+      "dividend_ttm": null,
+      "dividend_yield": null,
+      "next_earnings_date": null,
+      "earnings_in_days": null,
+      "recent_volumes": [
+        240000.0,
+        100400.0,
+        300400.0,
+        270400.0,
+        1103900.0,
+        236800.0,
+        179700.0,
+        290500.0,
+        24400.0,
+        33600.0
+      ],
+      "notes": [
+        "Volume spike: 2.39x yesterday, 1.07x prior 3-day avg (need >= 2x either).",
+        "RSI change: +10.8 over last 5 days (57.1 -> 67.8; need >= +10).",
+        "Volume approaching expansion trigger (76% of the way there).",
+        "Bollinger band-width at 6.7th percentile of last 120 days.",
+        "Indicator confirmations: 7/8 passed. Failed: ICHIMOKU."
+      ]
+    }
+  ]
 }
