@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T19:07:45Z",
-  "duration_seconds": 888.1,
-  "mode": "full",
+  "generated_at": "2026-12-17T20:18:30Z",
+  "duration_seconds": 0.3,
+  "mode": "intraday",
   "criteria": {
     "max_price": 1000000,
     "min_price": 1.0,
@@ -9,90 +9,9 @@
     "near_expansion_ratio": 0.75
   },
   "counts": {
-    "match": 1,
+    "match": 0,
     "watch": 0,
     "none": 0
   },
-  "results": [
-    {
-      "ticker": "CRT",
-      "status": "match",
-      "current_price": 13.825,
-      "expected_low": 13.012,
-      "expected_high": 14.638,
-      "year_high": 14.2189,
-      "year_low": 6.7442,
-      "bandwidth_percentile": 6.67,
-      "avg_dollar_volume": 142952.57,
-      "volume_ratio": 1.6927,
-      "expansion_progress": 1.4719,
-      "confirmations_passed": 6,
-      "confirmations_total": 8,
-      "indicators": {
-        "rsi": {
-          "pass": true,
-          "value": 60.64,
-          "desc": "RSI in bullish-but-not-overbought band"
-        },
-        "macd": {
-          "pass": false,
-          "value": -0.0432,
-          "desc": "MACD line above signal line"
-        },
-        "momentum": {
-          "pass": true,
-          "value": 3.17,
-          "desc": "N-day rate of change positive (%)"
-        },
-        "lsma": {
-          "pass": true,
-          "value": 13.3863,
-          "desc": "Price above rising least-squares MA"
-        },
-        "ema": {
-          "pass": true,
-          "value": 13.2021,
-          "desc": "Price above EMA"
-        },
-        "ichimoku": {
-          "pass": true,
-          "value": 12.8181,
-          "desc": "Price above the Ichimoku cloud"
-        },
-        "vwap": {
-          "pass": true,
-          "value": 13.4217,
-          "desc": "Price above rolling VWAP"
-        },
-        "mfi": {
-          "pass": false,
-          "value": 41.46,
-          "desc": "Money Flow Index in bullish band"
-        }
-      },
-      "dividend_ttm": null,
-      "dividend_yield": null,
-      "next_earnings_date": null,
-      "earnings_in_days": null,
-      "recent_volumes": [
-        17503.0,
-        5700.0,
-        5800.0,
-        9500.0,
-        17900.0,
-        5700.0,
-        3900.0,
-        8100.0,
-        5400.0,
-        8500.0
-      ],
-      "notes": [
-        "Volume spike: 3.07x yesterday, 2.50x prior 3-day avg (need >= 2x either).",
-        "RSI change: +10.6 over last 5 days (50.1 -> 60.6; need >= +10).",
-        "Volume contracted then expanded on latest bar.",
-        "Bollinger band-width at 6.7th percentile of last 120 days.",
-        "Indicator confirmations: 6/8 passed. Failed: MACD, MFI."
-      ]
-    }
-  ]
+  "results": []
 }
