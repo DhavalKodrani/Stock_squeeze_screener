@@ -1,13 +1,4 @@
 {
-  "timestamp": "2026-12-28T23:50:43.416482",
-  "tickers": {
-    "NWSA": {
-      "year_high": 31.5538,
-      "year_low": 22.0335
-    },
-    "VNME": {
-      "year_high": 10.42,
-      "year_low": 10.016
-    }
-  }
+  "timestamp": "2026-12-29T21:19:43.917249",
+  "tickers": {}
 }
