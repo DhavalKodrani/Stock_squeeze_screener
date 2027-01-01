@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T15:19:34Z",
-  "duration_seconds": 0.0,
-  "mode": "intraday",
+  "generated_at": "2027-01-01T21:22:08Z",
+  "duration_seconds": 574.5,
+  "mode": "full",
   "criteria": {
     "max_price": 1000000,
     "min_price": 1.0,
